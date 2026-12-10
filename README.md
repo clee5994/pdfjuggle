@@ -1,4 +1,4 @@
-# PDFJuggle — Demo / Sample Repository
+# PDFJuggle — **93 PDF tools. No uploads. No sign-up.**
 
 > **93 PDF tools. No uploads. No sign-up.**
 > Merge, compress, convert, edit, sign, OCR and translate PDFs right in your browser.
