@@ -1,12 +1,6 @@
 <div align="center">
 
 <a href="https://pdfjuggle.com">
-  <img src="assets/logo.png" alt="PDFJuggle logo" width="90">
-</a>
-
-<br>
-
-<a href="https://pdfjuggle.com">
   <img src="assets/banner.png" alt="PDFJuggle — 93 PDF Tools, Visit and Use Free" width="100%">
 </a>
 
