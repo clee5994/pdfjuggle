@@ -1,0 +1,30 @@
+PDFJuggle Demo Repository Licence
+Copyright (c) 2026 PDFJuggle. All rights reserved.
+
+This repository contains demonstration and sample material only. It is not
+the production PDFJuggle codebase.
+
+1. PERMITTED USE
+   You may view, download and run the demo examples in this repository for
+   personal, educational and evaluation purposes. You may reference small
+   snippets with attribution to PDFJuggle (https://pdfjuggle.com).
+
+2. RESTRICTIONS
+   - No commercial use of the material in this repository.
+   - No re-hosting, mirroring or operating a competing PDF-tools service
+     based on this material or on the PDFJuggle product design, branding,
+     name, logo or copy.
+   - No redistribution of this repository, in whole or in part, except for
+     unmodified forks on GitHub for evaluation purposes.
+   - No use of the PDFJuggle name, logo or trademarks to imply endorsement.
+
+3. NO WARRANTY
+   The demo material is provided "as is", without warranty of any kind.
+   The examples are simplified demonstrations and are not production-ready.
+
+4. FULL PRODUCT
+   The complete PDFJuggle product is available at https://pdfjuggle.com.
+   Nothing in this licence grants rights to the production source code,
+   admin systems, payment integration or infrastructure.
+
+For licensing questions: support@pdfjuggle.com
